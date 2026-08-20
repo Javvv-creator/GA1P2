@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Javier Top -->
+
+<ensaladas>
+  <ensalada>
+    <Nombre>Ensalada César con Pollo</Nombre> <!-- Ensalada numero 1 -->
+    <Ingredientes>  <!-- Listado de ingredientes -->
+        1 lechuga romana, 
+        200g pechuga de pollo, 
+        1/2 taza crutones, 
+        50g queso parmesano, 
+        3 cucharadas aderezo César
+    </Ingredientes>
+    <Instrucciones> <!-- Pasos a seguir -->
+        1. Lavar y picar la lechuga
+        2. Cocinar el pollo a la plancha y trocear
+        3. Mezclar la lechuga, el pollo y los crutones
+        4. Agregar el queso parmesano y bañar con aderezo
+    </Instrucciones>
+    <Calorias>380 kcal</Calorias> <!-- Calorias estimadas -->
+    <Tipo>Plato Fuerte</Tipo>  <!-- Categoria -->
+  </ensalada>
+  <ensalada>
+    <Nombre>Ensalada Griega</Nombre> <!-- Ensalada numero 2 -->
+    <Ingredientes>  <!-- Listado de ingredientes -->
+        1 pepino, 
+        2 tomates, 
+        1/2 cebolla morada, 
+        100g queso feta, 
+        1/2 taza aceitunas negras, 
+        2 cucharadas aceite de oliva
+    </Ingredientes>
+    <Instrucciones> <!-- Pasos a seguir -->
+        1. Cortar el pepino en rodajas y los tomates en cubos
+        2. Cortar la cebolla en plumas finas
+        3. Unir vegetales con las aceitunas y el queso feta
+        4. Aliñar con aceite de oliva y orégano al gusto
+    </Instrucciones>
+    <Calorias>250 kcal</Calorias> <!-- Calorias estimadas -->
+    <Tipo>Acompañamiento</Tipo>  <!-- Categoria -->
+  </ensalada>
+  <ensalada>
+    <Nombre>Ensalada Caprese</Nombre> <!-- Ensalada numero 3 -->
+    <Ingredientes>  <!-- Listado de ingredientes -->
+        2 tomates maduros, 
+        150g queso mozzarella fresco, 
+        1 manojo hojas de albahaca, 
+        2 cucharadas aceite de oliva, 
+        1 cucharada vinagre balsámico
+    </Ingredientes>
+    <Instrucciones> <!-- Pasos a seguir -->
+        1. Cortar los tomates y la mozzarella en rodajas
+        2. Alternar rodajas de tomate, queso y hojas de albahaca
+        3. Rociar con aceite de oliva y vinagre balsámico
+        4. Sazonar con sal y pimienta recién molida
+    </Instrucciones>
+    <Calorias>220 kcal</Calorias> <!-- Calorias estimadas -->
+    <Tipo>Italiana</Tipo>  <!-- Categoria -->
+  </ensalada>
+  <ensalada>
+    <Nombre>Ensalada de Quinoa y Aguacate</Nombre> <!-- Ensalada numero 4 -->
+    <Ingredientes>  <!-- Listado de ingredientes -->
+        1 taza quinoa cocida, 
+        1 aguacate, 
+        1 taza tomates cherry, 
+        1/2 taza maíz dulce, 
+        1/4 taza cilantro picado, 
+        jugo de 1 limón
+    </Ingredientes>
+    <Instrucciones> <!-- Pasos a seguir -->
+        1. Cocinar la quinoa y dejar enfriar por completo
+        2. Cortar los tomates cherry a la mitad y el aguacate en cubos
+        3. Mezclar todos los ingredientes en un tazón grande
+        4. Aliñar con el jugo de limón, sal y un chorro de aceite
+    </Instrucciones>
+    <Calorias>310 kcal</Calorias> <!-- Calorias estimadas -->
+    <Tipo>Vegana y Saludable</Tipo>  <!-- Categoria -->
+  </ensalada>
+  <ensalada>
+    <Nombre>Ensalada de Espinaca y Fresas</Nombre> <!-- Ensalada numero 5 -->
+    <Ingredientes>  <!-- Listado de ingredientes -->
+        2 tazas espinacas frescas, 
+        1 taza fresas laminadas, 
+        50g queso de cabra, 
+        1/4 taza nueces picadas, 
+        2 cucharadas vinagreta de miel
+    </Ingredientes>
+    <Instrucciones> <!-- Pasos a seguir -->
+        1. Lavar y secar muy bien las espinacas
+        2. Colocar las espinacas de base y añadir las fresas
+        3. Desmenuzar el queso de cabra e incorporar las nueces
+        4. Aderezar con la vinagreta justo antes de servir
+    </Instrucciones>
+    <Calorias>280 kcal</Calorias> <!-- Calorias estimadas -->
+    <Tipo>Dulce-Salada y Ligera</Tipo>  <!-- Categoria -->
+  </ensalada>
+</ensaladas>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Javier Top -->
+
+<proyectos>
+  <proyecto>
+    <Nombre>Plataforma Mobile</Nombre> <!-- Proyecto numero 1 -->
+    <Objetivos>Desarrollar una app móvil de compras escalable con pagos</Objetivos> <!-- Meta principal -->
+    <Tecnologias>React Native, Node.js, MongoDB, Stripe API</Tecnologias> <!-- Tecnologias utilizadas -->
+    <Miembros>Javier Top, Karla Fabiola</Miembros> <!-- Integrantes -->
+    <Fecha_de_Entrega>2026-11-15</Fecha_de_Entrega> <!-- Fecha limite -->
+  </proyecto>
+  <proyecto>
+    <Nombre>Sistema de Gestión de Hospital</Nombre> <!-- Proyecto numero 2 -->
+    <Objetivos>Automatizar asignación de citas.</Objetivos> <!-- Meta principal -->
+    <Tecnologias>Java, Spring Boot, PostgreSQL</Tecnologias> <!-- Tecnologias utilizadas -->
+    <Miembros>Carlos David, Jonathan Torres, Diego</Miembros> <!-- Integrantes -->
+    <Fecha_de_Entrega>2027-02-28</Fecha_de_Entrega> <!-- Fecha limite -->
+  </proyecto>
+  <proyecto>
+    <Nombre>Dashboard Financiero</Nombre> <!-- Proyecto numero 3 -->
+    <Objetivos>Procesar datos contables en tiempo real para generar reportes</Objetivos> <!-- Meta principal -->
+    <Tecnologias>Python, FastAPI, Apache Kafka, CSS</Tecnologias> <!-- Tecnologias utilizadas -->
+    <Miembros>Sofia Patzan, Jostyn Patzan</Miembros> <!-- Integrantes -->
+    <Fecha_de_Entrega>2026-09-30</Fecha_de_Entrega> <!-- Fecha limite -->
+  </proyecto>
+  <proyecto>
+    <Nombre>Atención al Cliente con IA</Nombre> <!-- Proyecto numero 4 -->
+    <Objetivos>Automatizar la resolución de dudas frecuentes mediante IA</Objetivos> <!-- Meta principal -->
+    <Tecnologias>Python, OpenAI API</Tecnologias> <!-- Tecnologias utilizadas -->
+    <Miembros>Mario Tumax, Leslie Velasquez</Miembros> <!-- Integrantes -->
+    <Fecha_de_Entrega>2026-10-10</Fecha_de_Entrega> <!-- Fecha limite -->
+  </proyecto>
+  <proyecto>
+    <Nombre>Portal para Logística</Nombre> <!-- Proyecto numero 5 -->
+    <Objetivos>Control de inventarios</Objetivos> <!-- Meta principal -->
+    <Tecnologias>.NET Core, C#, Microsoft SQL Server</Tecnologias> <!-- Tecnologias utilizadas -->
+    <Miembros>Anthony Boch, Juan David, Abner Xajpot</Miembros> <!-- Integrantes -->
+    <Fecha_de_Entrega>2027-01-20</Fecha_de_Entrega> <!-- Fecha limite -->
+  </proyecto>
+</proyectos>         

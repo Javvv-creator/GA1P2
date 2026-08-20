@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Javier Top -->
+
+<sopas>
+  <sopa>
+    <Nombre>Sopa de Pollo con Verduras</Nombre> <!-- Sopa numero 1 -->
+    <Ingredientes>  <!-- Listado de ingredientes -->
+        200g pechuga de pollo, 
+        1 zanahoria, 
+        1 papa, 
+        1 rama de apio, 
+        1/2 cebolla, 
+        1 litro caldo de pollo
+    </Ingredientes>
+    <Instrucciones> <!-- Pasos a seguir -->
+        1. Picar todas las verduras y cortar el pollo en cubos
+        2. Hervir el caldo e incorporar el pollo y verduras
+        3. Cocinar a fuego medio durante 30 minutos
+        4. Sazonar con sal, pimienta y cilantro al gusto
+    </Instrucciones>
+    <Tiempo>40 minutos</Tiempo> <!-- Tiempo estimado -->
+    <Sabor>Salado</Sabor>  <!-- Sabor -->
+  </sopa>
+  <sopa>
+    <Nombre>Crema de Tomate Rostizado</Nombre> <!-- Sopa numero 2 -->
+    <Ingredientes>  <!-- Listado de ingredientes -->
+        6 tomates maduros, 
+        2 dientes de ajo, 
+        1/2 cebolla, 
+        1/2 taza crema de leche, 
+        500ml caldo vegetal, 
+        hojas de albahaca
+    </Ingredientes>
+    <Instrucciones> <!-- Pasos a seguir -->
+        1. Hornear tomates, ajo y cebolla a 200°C por 20 min
+        2. Licuar los vegetales horneados con el caldo caliente
+        3. Verter en una olla, añadir la crema y calentar
+        4. Decorar con hojas de albahaca fresca
+    </Instrucciones>
+    <Tiempo>35 minutos</Tiempo> <!-- Tiempo estimado -->
+    <Sabor>Toque Ácido</Sabor>  <!-- Sabor -->
+  </sopa>
+  <sopa>
+    <Nombre>Sopa Ramen de Cerdo</Nombre> <!-- Sopa numero 3 -->
+    <Ingredientes>  <!-- Listado de ingredientes -->
+        150g fideos ramen, 
+        750ml caldo dashi con miso, 
+        100g panceta de cerdo, 
+        1 huevo cocido, 
+        2 tallos de cebollín
+    </Ingredientes>
+    <Instrucciones> <!-- Pasos a seguir -->
+        1. Dorar la panceta en una sartén hasta que esté crujiente
+        2. Calentar el caldo miso a fuego lento
+        3. Hervir los fideos en agua por 3 minutos y escurrir
+        4. Servir los fideos, verter caldo y colocar toppings
+    </Instrucciones>
+    <Tiempo>50 minutos</Tiempo> <!-- Tiempo estimado -->
+    <Sabor>Intenso</Sabor>  <!-- Sabor -->
+  </sopa>
+  <sopa>
+    <Nombre>Sopa Minestrone</Nombre> <!-- Sopa numero 4 -->
+    <Ingredientes>  <!-- Listado de ingredientes -->
+        1/2 taza pasta corta, 
+        1/2 taza frijoles blancos, 
+        1 calabacín, 
+        1/2 taza tomate triturado, 
+        750ml caldo de verduras
+    </Ingredientes>
+    <Instrucciones> <!-- Pasos a seguir -->
+        1. Sofreír el calabacín y añadir el tomate triturado
+        2. Agregar el caldo vegetal y los frijoles cocidos
+        3. Añadir la pasta y cocinar hasta que esté al dente
+        4. Servir caliente con queso parmesano rallado
+    </Instrucciones>
+    <Tiempo>30 minutos</Tiempo> <!-- Tiempo estimado -->
+    <Sabor>Vegetal</Sabor>  <!-- Sabor -->
+  </sopa>
+  <sopa>
+    <Nombre>Crema de Champiñones</Nombre> <!-- Sopa numero 5 -->
+    <Ingredientes>  <!-- Listado de ingredientes -->
+        250g champiñones frescos, 
+        2 cucharadas mantequilla, 
+        1/2 cebolla, 
+        500ml caldo de res, 
+        1/2 taza crema agria
+    </Ingredientes>
+    <Instrucciones> <!-- Pasos a seguir -->
+        1. Saltear los champiñones picados en mantequilla y cebolla
+        2. Agregar el caldo de res y cocinar durante 15 minutos
+        3. Procesar o licuar hasta obtener una textura suave
+        4. Incorporar la crema agria, sazonar y servir
+    </Instrucciones>
+    <Tiempo>25 minutos</Tiempo> <!-- Tiempo estimado -->
+    <Sabor>Cremoso</Sabor>  <!-- Sabor -->
+  </sopa>
+</sopas>

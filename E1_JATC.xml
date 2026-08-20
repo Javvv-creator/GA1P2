@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Javier Top -->
+
+<pastel>
+  <pasteles>
+    <Nombre>Pastel de Chocolate</Nombre> <!-- Pastel numero 1-->
+    <Ingredientes>  <!-- Listado de ingredientes-->
+        2 tazas de harina, 
+        2 tazas de azucar, 
+        3/4 taza de cacao, 
+        2 huevos, 
+        1 taza de leche, 
+        1/2 taza de aceite, 
+        1 taza de agua hirviendo
+    </Ingredientes>
+    <Instrucciones>
+        1. Mezclar harina, azucar y cacao
+        2. Añadir huevos, leche y aceite; batir 2 min
+        3. Incorporar agua hirviendo
+        4. Hornear a 175°C por 35 min
+    </Instrucciones>
+    <Tiempo>35 minutos</Tiempo> <!-- Tiempo estimado -->
+    <Dificultad>Media</Dificultad>  <!-- Dificultad estimada-->
+  </pasteles>
+  <pasteles>
+    <Nombre>Pastel Red Velvet</Nombre> <!-- Pastel numero 2-->
+    <Ingredientes>  <!-- Listado de ingredientes-->
+        2.5 tazas de harina, 
+        1.5 tazas de azucar, 
+        1 cucharadita de cacao, 
+        2 huevos, 
+        1.5 tazas de aceite, 
+        1 taza suero de leche, 
+        2 ccuhchaditas colorante rojo, 
+        1 cucharadita vinagre
+    </Ingredientes>
+    <Instrucciones> <!-- Pasos a seguir-->
+        1. Cernir secos. 
+        2. Batir aceite, suero de leche, huevos, colorante y vinagre 
+        3. Unir mezclas sin batir en exceso
+        4. Hornear a 175°C por 30 min
+    </Instrucciones>
+    <Tiempo>30 minutos</Tiempo> <!-- Tiempo estimado-->
+    <Dificultad>Media</Dificultad>  <!-- Dificultad estimada-->
+  </pasteles>
+  <pasteles>
+    <Nombre>Pastel de Zanahoria</Nombre> <!-- Pastel numero 3 -->
+    <Ingredientes>  <!-- Listado de ingredientes-->
+        2 tazas de harina, 
+        4 huevos, 
+        1.25 tazas de aceite, 
+        2 tazas de azucar, 
+        3 tazas zanahoria rallada, 
+        1 taza nueces, 
+        2 cucharaditas canela
+    </Ingredientes>
+    <Instrucciones> <!-- Pasos a seguir-->
+        1. Meclar harina, canela y polvo de hornear
+        2. Batir aceite, azucar y huevos uno a uno
+        3. Integrar secos y envolver la zanahoria con nueces
+        4. Hornear a 175°C por 40 min
+    </Instrucciones>
+    <Tiempo>40 minutos</Tiempo> <!-- Tiempo estimado-->
+    <Dificultad>Media</Dificultad>  <!-- Dificultad estimada-->
+  </pasteles>
+  <pasteles>
+    <Nombre>Pastel Tres Leches</Nombre> <!-- Pastel numero 4 -->
+    <Ingredientes>  <!-- Listado de ingredientes-->
+        5 tazas harina, 
+        5 huevos, 
+        1 taza azucar, 
+        1 lata leche condensada, 
+        1 lata leche evaporada, 
+        1 taza crema para batir
+    </Ingredientes> 
+    <Instrucciones> <!-- Pasos a seguir -->
+        1. Batir claras a nieve, añadir azucar, yemas y harina
+        2. Hornear bizcocho a 175°C por 30 min
+        3. Licuar las 3 leches
+        4. Picotear el pastel caliente y bañar
+    </Instrucciones>
+    <Tiempo>30 minutos</Tiempo> <!-- Tiempo estimado-->
+    <Dificultad>Facil</Dificultad>  <!-- Dificultad estimada-->
+  </pasteles>
+  <pasteles>
+    <Nombre>Pastel de Limón</Nombre> <!-- Pastel numero 5-->
+    <Ingredientes>  <!-- Listado de ingredientes-->
+        2 tazas harina, 200g mantequilla, 
+        1 taza azucar, 
+        3 huevos, ralladura y jugo de 2 limones, 
+        1/2 taza yogur natural
+    </Ingredientes>
+    <Instrucciones> <!-- Pasos a seguir-->
+        1. Acremar mantequilla con azucar y ralladura
+        2. Añadir huevos uno a uno
+        3. Alternar harina, yogur y jugo de limón
+        4. Hornear a 160°C por 45 min
+    </Instrucciones>
+    <Tiempo>45 minutos</Tiempo> <!-- Tiempo estimado-->
+    <Dificultad>Facil</Dificultad>  <!-- Dificultad estimada-->
+  </pasteles>
+</pastel>

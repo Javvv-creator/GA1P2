@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Javier Top -->
+ 
+<tarjetas_graficas>
+  <tarjeta_grafica>
+    <Fabricante>NVIDIA</Fabricante> <!-- Tarjeta numero 1 -->
+    <Modelo>GeForce RTX 4090</Modelo> <!-- Modelo-->
+    <Memoria_VRAM>24 GB GDDR6X</Memoria_VRAM> <!-- Memoria de video -->
+    <Resolucion_Maxima>7680x4320 (8K)</Resolucion_Maxima> <!-- Resolución máxima-->
+    <Puertos_de_Conexion>1x HDMI 2.1a, 3x DisplayPort 1.4a</Puertos_de_Conexion> <!-- Puertos disponibles -->
+  </tarjeta_grafica>
+  <tarjeta_grafica>
+    <Fabricante>AMD</Fabricante> <!-- Tarjeta numero 2 -->
+    <Modelo>Radeon RX 7900 XTX</Modelo> <!-- Modelo -->
+    <Memoria_VRAM>24 GB GDDR6</Memoria_VRAM> <!-- Memoria de video -->
+    <Resolucion_Maxima>7680x4320 (8K)</Resolucion_Maxima> <!-- Resolcion maxima-->
+    <Puertos_de_Conexion>1x HDMI 2.1, 2x DisplayPort 2.1, 1x USB Type-C</Puertos_de_Conexion> <!-- Puertos disponibles -->
+  </tarjeta_grafica>
+  <tarjeta_grafica>
+    <Fabricante>NVIDIA</Fabricante> <!-- Tarjeta numero 3 -->
+    <Modelo>GeForce RTX 4070 Super</Modelo> <!-- Modelo -->
+    <Memoria_VRAM>12 GB GDDR6X</Memoria_VRAM> <!-- Memoria de video -->
+    <Resolucion_Maxima>7680x4320 (8K)</Resolucion_Maxima> <!-- Resolucion maxima-->
+    <Puertos_de_Conexion>1x HDMI 2.1a, 3x DisplayPort 1.4a</Puertos_de_Conexion> <!-- Puertos disponibles -->
+  </tarjeta_grafica>
+  <tarjeta_grafica>
+    <Fabricante>Intel</Fabricante> <!-- Tarjeta numero 4 -->
+    <Modelo>Arc A770</Modelo> <!-- Modelo -->
+    <Memoria_VRAM>16 GB GDDR6</Memoria_VRAM> <!-- Memoria de video -->
+    <Resolucion_Maxima>7680x4320 (8K)</Resolucion_Maxima> <!-- Resolucion maxima-->
+    <Puertos_de_Conexion>1x HDMI 2.1, 3x DisplayPort 2.0</Puertos_de_Conexion> <!-- Puertos disponibles -->
+  </tarjeta_grafica>
+  <tarjeta_grafica>
+    <Fabricante>AMD</Fabricante> <!-- Tarjeta numero 5 -->
+    <Modelo>Radeon RX 6700 XT</Modelo> <!-- Modelo -->
+    <Memoria_VRAM>12 GB GDDR6</Memoria_VRAM> <!-- Memoria de video -->
+    <Resolucion_Maxima>7680x4320 (8K)</Resolucion_Maxima> <!-- Resolucion maxima-->
+    <Puertos_de_Conexion>1x HDMI 2.1, 3x DisplayPort 1.4a</Puertos_de_Conexion> <!-- Puertos disponibles -->
+  </tarjeta_grafica>
+</tarjetas_graficas>
